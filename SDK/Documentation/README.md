@@ -1,6 +1,6 @@
 # VPNKit Version
 ------
-The latest version of the WLVPN Apple SDK is 7.3.0
+The latest version of the WLVPN Apple SDK is 7.3.1
 
 ## Getting started
 
