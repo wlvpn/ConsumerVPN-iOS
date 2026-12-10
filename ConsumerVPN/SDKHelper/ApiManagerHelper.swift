@@ -65,6 +65,10 @@ class ApiManagerHelper: NSObject {
         return apiManager.isLoggedIn()
     }
     
+    func isActiveUser() -> Bool {
+        return apiManager.isActiveUser
+    }
+    
     func isNetworkReachable() -> Bool {
         return apiManager.networkIsReachable
     }

@@ -1,5 +1,13 @@
 # VPNKit Changelog
 
+## VPNKit 7.3.1
+
+### Improvements
+- Fixed an issue where the disconnect notification was not triggered when the application was relaunched with Connect On Demand enabled.
+- Improved the quantum-resistant transition failure reason: it now includes the underlying error and HTTP status (for example "request timed out") instead of a generic error.
+- Increased the quantum-resistant transition API call timeout from 2 to 5 seconds.
+- Improved `apiManager.isLoggedIn` method to report correct login state.
+
 ## VPNKit 7.3.0
 
 ### New Items

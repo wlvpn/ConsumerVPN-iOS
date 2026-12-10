@@ -11,6 +11,13 @@ ConsumerVPN is a ready-to-brand application built with Swift and the WLVPN VPN S
 
 📚 [Setup Instructions](https://github.com/wlvpn/ConsumerVPN-iOS/tree/main/ConsumerVPN/README.md)
 
+## VPNKit Version
+The current public release of VPNKit (WLVPN Apple SDK) is **7.3.1**.
+
+See the [VPNKit Changelog](https://github.com/wlvpn/ConsumerVPN-iOS/blob/main/SDK/Documentation/Changelog.md) for what changed in each release.
+
+<!-- Maintainer note: update this version only when a new VPNKit release is published to this public repository, matching the top entry in SDK/Documentation/Changelog.md. -->
+
 ## 🎨 Theming & Customization
 ConsumerVPN includes a built-in theming system to help you quickly rebrand the app:
 - Customize colors, typography, and layout in `Theme.swift`

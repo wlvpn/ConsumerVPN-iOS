@@ -229,6 +229,8 @@
 		F5C16FAA09C3B509A119DFCB /* AccessibilityIdentifier.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AccessibilityIdentifier.swift; sourceTree = "<group>"; };
 		F5C16FB8ADBA586FDF33DFCE /* AboutViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AboutViewController.swift; sourceTree = "<group>"; };
 		F5C16FC3AFE395DAB2AFE052 /* HelperExtensions.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = HelperExtensions.swift; sourceTree = "<group>"; };
+		F605598C30C99A820031C3B7 /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		F605598D30C99A820031C3B7 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		F6395A0B2922860C00FADD31 /* StoreKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = StoreKit.framework; path = System/Library/Frameworks/StoreKit.framework; sourceTree = SDKROOT; };
 		F6468044302CE0570079BF0A /* ConsumerVPNOpenVPNExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ConsumerVPNOpenVPNExtension.entitlements; sourceTree = "<group>"; };
 		F6468045302CE0570079BF0A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
@@ -360,6 +362,8 @@
 			isa = PBXGroup;
 			children = (
 				F6D15F182C734E7A00667D5E /* Version.xcconfig */,
+				F605598C30C99A820031C3B7 /* LICENSE */,
+				F605598D30C99A820031C3B7 /* README.md */,
 				37D7324B1BF103E3005733C8 /* ConsumerVPN */,
 				F5C16D99863A150885260B3C /* Theme */,
 				45ACC88120BDDBE400AEF62D /* SDK */,

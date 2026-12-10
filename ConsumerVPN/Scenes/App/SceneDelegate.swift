@@ -36,8 +36,8 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
                                                   settingsVC: settingsVC)
         appCoordinator.tabController = tabBarC
         
-        // No user object means not signed in, so show login view
-        if !ApiManagerHelper.shared.isUserLogin() {
+        // No active user means not signed in or inactive/closed account, so show login view.
+        if !ApiManagerHelper.shared.isActiveUser() {
             appCoordinator.beginLoginFlow()
         }
         
